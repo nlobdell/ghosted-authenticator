@@ -62,7 +62,7 @@ final class GhostedApiClient
 		String configured = config.apiBaseUrl();
 		if (configured == null || configured.trim().isEmpty())
 		{
-			return "https://ghosted.smirkhub.com";
+			return "https://ghostedclan.com";
 		}
 		return configured.trim().replaceAll("/+$", "");
 	}

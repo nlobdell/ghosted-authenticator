@@ -30,7 +30,7 @@ The plugin is designed to be safe for Plugin Hub review:
 - RuneLite
 - A Ghosted account
 - Membership in the configured Ghosted Wise Old Man group
-- Access to the Ghosted web app at `https://ghosted.smirkhub.com`
+- Access to the Ghosted web app at `https://ghostedclan.com`
 
 ## Configuration
 
@@ -43,7 +43,7 @@ The plugin exposes a very small config surface:
 The advanced API base URL should normally stay at the production default:
 
 ```text
-https://ghosted.smirkhub.com
+https://ghostedclan.com
 ```
 
 For local development against a local Ghosted app, use only the site origin:

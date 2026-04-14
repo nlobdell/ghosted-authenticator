@@ -12,7 +12,7 @@ public interface GhostedAuthenticatorConfig extends Config
 		name = "Open browser automatically",
 		description = "Open the Ghosted verification page right after a pairing starts",
 		position = 0,
-		warning = "This plugin sends your RuneScape account hash and current username to ghosted.smirkhub.com when you choose to link your account."
+		warning = "This plugin sends your RuneScape account hash and current username to ghostedclan.com when you choose to link your account."
 	)
 	default boolean openBrowserOnStart()
 	{
@@ -38,6 +38,6 @@ public interface GhostedAuthenticatorConfig extends Config
 	)
 	default String apiBaseUrl()
 	{
-		return "https://ghosted.smirkhub.com";
+		return "https://ghostedclan.com";
 	}
 }
